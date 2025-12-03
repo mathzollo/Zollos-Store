@@ -6,7 +6,5 @@ expo init loja-demo
 cd loja-demo
 npm install axios
 
-3) Substitua o conteúdo de App.js pelo código acima.
-
-4) Rodar:
+3) Rodar:
 expo start
